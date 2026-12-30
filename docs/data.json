@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T15:56:10.946Z",
+ "generatedAt": "2026-12-30T15:26:28.328Z",
  "since": "2026-08-10",
  "currency": "EUR",
  "abandonedAvailable": true,
@@ -14494,7 +14494,7 @@
     "total": 2,
     "shown": 1,
     "activated": 0,
-    "revenue": 496.6,
+    "revenue": 542.5,
     "recovered": 1,
     "recoveredRevenue": 74.95,
     "recoveredList": [
@@ -14682,17 +14682,17 @@
    "upsellOrdersList": [],
    "shown": {},
    "abandoned": {
-    "total": 18,
-    "shown": 12,
+    "total": 0,
+    "shown": 0,
     "activated": 0,
-    "revenue": 1055.13,
+    "revenue": 0,
     "recovered": 0,
     "recoveredRevenue": 0,
     "recoveredList": [],
     "ab": {
      "test": 0,
      "control": 0,
-     "none": 18
+     "none": 0
     },
     "recAb": {
      "test": 0,
@@ -14743,20 +14743,13 @@
    "upsellOrdersList": [],
    "shown": {},
    "abandoned": {
-    "total": 21,
-    "shown": 13,
+    "total": 16,
+    "shown": 11,
     "activated": 0,
-    "revenue": 1868,
-    "recovered": 2,
-    "recoveredRevenue": 508.82,
+    "revenue": 1382.33,
+    "recovered": 1,
+    "recoveredRevenue": 208.12,
     "recoveredList": [
-     {
-      "name": "#68052248461644",
-      "order": "",
-      "created": "2026-09-30T10:38:33Z",
-      "completed": "2026-09-30T12:14:15Z",
-      "value": 300.7
-     },
      {
       "name": "#67742864146764",
       "order": "",
@@ -14768,12 +14761,12 @@
     "ab": {
      "test": 0,
      "control": 0,
-     "none": 21
+     "none": 16
     },
     "recAb": {
      "test": 0,
      "control": 0,
-     "none": 2
+     "none": 1
     }
    },
    "products": {},
@@ -18257,7 +18250,7 @@
     "total": 45,
     "shown": 0,
     "activated": 0,
-    "revenue": 4488.79,
+    "revenue": 4495.18,
     "recovered": 0,
     "recoveredRevenue": 0,
     "recoveredList": [],
@@ -18623,7 +18616,7 @@
     "total": 22,
     "shown": 0,
     "activated": 0,
-    "revenue": 2107.25,
+    "revenue": 2107.1,
     "recovered": 0,
     "recoveredRevenue": 0,
     "recoveredList": [],
@@ -19233,7 +19226,7 @@
     "total": 37,
     "shown": 0,
     "activated": 0,
-    "revenue": 3637.42,
+    "revenue": 3688.37,
     "recovered": 0,
     "recoveredRevenue": 0,
     "recoveredList": [],
@@ -19474,17 +19467,17 @@
    "upsellOrdersList": [],
    "shown": {},
    "abandoned": {
-    "total": 48,
+    "total": 47,
     "shown": 0,
     "activated": 0,
-    "revenue": 3618.7,
+    "revenue": 3518.71,
     "recovered": 0,
     "recoveredRevenue": 0,
     "recoveredList": [],
     "ab": {
      "test": 0,
      "control": 0,
-     "none": 48
+     "none": 47
     },
     "recAb": {
      "test": 0,
@@ -20145,22 +20138,22 @@
    "upsellOrdersList": [],
    "shown": {},
    "abandoned": {
-    "total": 38,
+    "total": 37,
     "shown": 0,
     "activated": 0,
-    "revenue": 2812.78,
+    "revenue": 2751.81,
     "recovered": 0,
     "recoveredRevenue": 0,
     "recoveredList": [],
     "ab": {
      "test": 0,
      "control": 0,
-     "none": 38
+     "none": 37
     },
     "recAb": {
      "test": 0,
      "control": 0,
-     "none": 2
+     "none": 3
     }
    },
    "products": {},
@@ -20262,22 +20255,22 @@
     "revenue": 0
    },
    "newCustomers": 0,
-   "sessions": 16447,
+   "sessions": 16448,
    "convSessions": 326,
    "upsellOrdersList": [],
    "shown": {},
    "abandoned": {
-    "total": 56,
+    "total": 55,
     "shown": 0,
     "activated": 0,
-    "revenue": 4867.2,
+    "revenue": 4718.2,
     "recovered": 0,
     "recoveredRevenue": 0,
     "recoveredList": [],
     "ab": {
      "test": 0,
      "control": 0,
-     "none": 56
+     "none": 55
     },
     "recAb": {
      "test": 0,
@@ -20323,22 +20316,83 @@
     "revenue": 0
    },
    "newCustomers": 0,
-   "sessions": 9618,
-   "convSessions": 175,
+   "sessions": 15377,
+   "convSessions": 289,
    "upsellOrdersList": [],
    "shown": {},
    "abandoned": {
-    "total": 27,
+    "total": 48,
     "shown": 0,
     "activated": 0,
-    "revenue": 2158.6,
+    "revenue": 4141.18,
     "recovered": 0,
     "recoveredRevenue": 0,
     "recoveredList": [],
     "ab": {
      "test": 0,
      "control": 0,
-     "none": 27
+     "none": 48
+    },
+    "recAb": {
+     "test": 0,
+     "control": 0,
+     "none": 0
+    }
+   },
+   "products": {},
+   "scenarios": {},
+   "ab": {
+    "test": {
+     "orders": 0,
+     "upsellOrders": 0,
+     "revenue": 0
+    },
+    "control": {
+     "orders": 0,
+     "upsellOrders": 0,
+     "revenue": 0
+    },
+    "none": {
+     "orders": 0,
+     "upsellOrders": 0,
+     "revenue": 0
+    }
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "orders": 0,
+   "totalRevenue": 0,
+   "upsellOrders": 0,
+   "upsellUnits": 0,
+   "upsellRevenue": 0,
+   "upsellOrdersRevenue": 0,
+   "upsellCogs": 0,
+   "upsellRevenueNet": 0,
+   "activatedOrders": 0,
+   "excluded": {
+    "ns": 0,
+    "koop": 0,
+    "zero": 0,
+    "revenue": 0
+   },
+   "newCustomers": 0,
+   "sessions": 7773,
+   "convSessions": 148,
+   "upsellOrdersList": [],
+   "shown": {},
+   "abandoned": {
+    "total": 21,
+    "shown": 0,
+    "activated": 0,
+    "revenue": 2259.05,
+    "recovered": 0,
+    "recoveredRevenue": 0,
+    "recoveredList": [],
+    "ab": {
+     "test": 0,
+     "control": 0,
+     "none": 21
     },
     "recAb": {
      "test": 0,
